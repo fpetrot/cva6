@@ -325,7 +325,7 @@ def main():
     for base, fn in (("cm_push_pop_all", gen_push_pop), ("cm_popret_all", gen_popret),
                      ("cm_mv_all", gen_mv)):
         for xlen in (32, 64):
-            name = f"{base}.S" if xlen == 32 else f"{base}_rv64.S"
+            name = f"{base}_rv{xlen}.S"
             desc, body = fn(xlen)
             with open(os.path.join(outdir, name), "w") as f:
                 f.write(HEADER.format(name=name, desc=desc) + body)
