@@ -6,7 +6,7 @@
 #   SPDX-License-Identifier: Apache-2.0 WITH SHL-2.0
 #   You may obtain a copy of the License at https://solderpad.org/licenses/
 # ------------------------------------------------------------------------------
-#   cm_push_pop_all.S
+#   cm_push_pop_all_rv32.S
 #
 #   cm.push and cm.pop for every register list (rlist 4 to 15) and every stack
 #   adjustment (spimm 0 to 3), on RV32.

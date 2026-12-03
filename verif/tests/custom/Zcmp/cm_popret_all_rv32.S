@@ -6,7 +6,7 @@
 #   SPDX-License-Identifier: Apache-2.0 WITH SHL-2.0
 #   You may obtain a copy of the License at https://solderpad.org/licenses/
 # ------------------------------------------------------------------------------
-#   cm_popret_all.S
+#   cm_popret_all_rv32.S
 #
 #   cm.popret and cm.popretz for every register list (rlist 4 to 15) and every
 #   stack adjustment (spimm 0 to 3), as the epilogue of a called function, on

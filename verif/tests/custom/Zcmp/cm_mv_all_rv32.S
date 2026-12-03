@@ -6,7 +6,7 @@
 #   SPDX-License-Identifier: Apache-2.0 WITH SHL-2.0
 #   You may obtain a copy of the License at https://solderpad.org/licenses/
 # ------------------------------------------------------------------------------
-#   cm_mv_all.S
+#   cm_mv_all_rv32.S
 #
 #   cm.mva01s and cm.mvsa01 for every pair of the eight s registers they can
 #   name (s0, s1, s2 to s7), on RV32:

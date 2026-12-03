@@ -12,17 +12,17 @@ RVTEST_CODE_BEGIN
     j success
 failure:
     li x1, 1
-	slli x1, x1, 1
-	addi x1, x1, 1
-	sw x1, tohost, t5
-	self_loop_2: j self_loop_2
+    slli x1, x1, 1
+    addi x1, x1, 1
+    sw x1, tohost, t5
+    self_loop_2: j self_loop_2
 
 success:
     li x1, 0
-	slli x1, x1, 1
-	addi x1, x1, 1
-	sw x1, tohost, t5
-	self_loop: j self_loop
+    slli x1, x1, 1
+    addi x1, x1, 1
+    sw x1, tohost, t5
+    self_loop: j self_loop
 
 RVTEST_CODE_END
 
