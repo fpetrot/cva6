@@ -1,0 +1,9 @@
+CONFIG_DIR=/labour/fred/cva6/flows/config
+SPIKE_PATH=/labour/fred/cva6/tools/spike
+NUM_JOBS=24
+VERIBLE_PATH=/verible_path/verible-v0.0-3922-g26d4b0e0/bin
+VERILATOR_INSTALL_DIR=/labour/fred/cva6/tools/verilator-v5.050
+YOSYS_PATH=/home/fpetrot/oss-cad-suite/bin
+VENV_PATH=/labour/fred/cva6/.venv
+PYTHON_PATH=/home/fpetrot/.local/bin
+CONFIG=/labour/fred/cva6/flows/config
